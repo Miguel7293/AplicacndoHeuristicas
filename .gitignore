@@ -1,0 +1,45 @@
+# === FLUTTER / DART ===
+.dart_tool/
+.buildlog/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+.idea/
+.vscode/
+build/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/.symlinks/
+ios/Pods/
+ios/Podfile.lock
+android/.gradle/
+android/app/debug
+android/app/profile
+android/app/release
+
+# === SUPABASE ===
+.supabase/
+supabase/.branches
+supabase/.temp
+supabase/functions/.env
+supabase/.env
+supabase/config.toml
+
+# === ENV / KEYS ===
+.env
+.env.local
+.env.development
+.env.production
+*.secret.json
+*.key
+*.pem
+
+# === SYSTEM FILES ===
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# === NODE (por si usas npm en edge functions) ===
+node_modules/
